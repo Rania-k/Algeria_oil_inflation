@@ -1,4 +1,4 @@
-# Project 2: Does the oil price drive Algeria's inflation?
+# Does the oil price drive Algeria's inflation?
 
 Algeria's economy and budget depend heavily on hydrocarbons, and the dinar has weakened over time.
 This project asks how much oil-price swings and dinar depreciation feed into consumer prices,
