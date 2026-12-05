@@ -1,0 +1,7 @@
+series,deterministics,ADF stat,p-value,lags (AIC),5% critical,conclusion
+log CPI (level),constant + trend,-2.92,0.155,14,-3.43,unit root not rejected
+log Brent (level),constant,-3.57,0.006,1,-2.87,stationary
+log DZD/USD (level),constant + trend,-1.88,0.666,1,-3.43,unit root not rejected
+Monthly inflation (dlog CPI),constant,-3.83,0.003,14,-2.87,stationary
+Oil price change (dlog Brent),constant,-9.64,0.0,2,-2.87,stationary
+Depreciation (dlog DZD/USD),constant,-10.31,0.0,0,-2.87,stationary

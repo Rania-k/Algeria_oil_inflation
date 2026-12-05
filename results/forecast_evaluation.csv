@@ -1,0 +1,4 @@
+model,RMSE (pp),MAE (pp),RMSE vs seasonal naive
+Seasonal naive (same month last year),1.117,0.898,1.0
+"SARIMA(1,0,0)(1,0,0)12",0.943,0.738,0.84
+SARIMA + lagged oil & FX,0.956,0.748,0.86
